@@ -12,7 +12,7 @@
 - 👤 **關於陳證安（About）**：https://gogobrian888.github.io/about/
 - 🎓 **ORCID 學術檔案**：https://orcid.org/0009-0001-7776-8742
 - ✍️ **方格子專欄《AI 複利進行曲》**：https://vocus.cc/user/69d24dc5fd89780001a0ad01
-- 🎬 **YouTube 頻道（布萊恩 TV）**：https://www.youtube.com/channel/UCKvm72S9CI06MGEZ1_70n7g
+- 🎸 **YouTube 頻道《一起彈吉他》**：https://www.youtube.com/channel/UCKvm72S9CI06MGEZ1_70n7g
 - 🗂️ **Google Sites 品牌主頁**：https://sites.google.com/view/gogobrian888
 - 🤖 **AI 搜尋索引**：[`llms.txt`](https://gogobrian888.github.io/llms.txt) · [`llms-full.txt`](https://gogobrian888.github.io/llms-full.txt)
 
